@@ -7,8 +7,6 @@
 
 I build interfaces that stay clear when the product gets complicated. Most of my work is in **React**, **React Native**, and **Angular**: forms, dashboards, mobile flows, and the small tools that make those screens easier to live with.
 
-علی پورمحمدی · فرانت‌اند، از ۲۰۱۸
-
 ## Selected work
 
 | Project | What it is |

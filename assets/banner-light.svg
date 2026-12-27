@@ -1,16 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
   <title id="title">Ali Poormohammadi</title>
   <desc id="desc">Frontend developer working in React, React Native, and Angular.</desc>
-  <rect width="1200" height="340" fill="#f4efe6"/>
-  <rect x="28" y="28" width="1144" height="284" fill="none" stroke="#1c1915" stroke-width="1.2"/>
-  <rect x="40" y="40" width="1120" height="260" fill="none" stroke="#1c1915" stroke-opacity="0.18" stroke-width="1"/>
+  <rect width="1200" height="300" fill="#f4efe6"/>
+  <rect x="28" y="28" width="1144" height="244" fill="none" stroke="#1c1915" stroke-width="1.2"/>
+  <rect x="40" y="40" width="1120" height="220" fill="none" stroke="#1c1915" stroke-opacity="0.18" stroke-width="1"/>
   <g fill="none" stroke="#0f6e62" stroke-width="1.4">
-    <path d="M96 170 L128 138 L160 170 L128 202 Z"/>
-    <path d="M128 122 L176 170 L128 218 L80 170 Z"/>
-    <circle cx="128" cy="170" r="7" fill="#0f6e62" stroke="none"/>
+    <path d="M96 150 L128 118 L160 150 L128 182 Z"/>
+    <path d="M128 102 L176 150 L128 198 L80 150 Z"/>
+    <circle cx="128" cy="150" r="7" fill="#0f6e62" stroke="none"/>
   </g>
-  <text x="214" y="128" fill="#0f6e62" font-family="Georgia, 'Times New Roman', serif" font-size="18" letter-spacing="4">FRONTEND  ·  SINCE 2018</text>
-  <text x="212" y="188" fill="#1c1915" font-family="Georgia, 'Times New Roman', serif" font-size="54">Ali Poormohammadi</text>
-  <text x="214" y="232" fill="#3f3a34" font-family="Georgia, 'Times New Roman', serif" font-size="22">React, React Native, Angular</text>
-  <text x="214" y="268" fill="#6b645c" font-family="Georgia, 'Times New Roman', serif" font-size="18">علی پورمحمدی</text>
+  <text x="214" y="112" fill="#0f6e62" font-family="Georgia, 'Times New Roman', serif" font-size="18" letter-spacing="4">FRONTEND  ·  SINCE 2018</text>
+  <text x="212" y="172" fill="#1c1915" font-family="Georgia, 'Times New Roman', serif" font-size="54">Ali Poormohammadi</text>
+  <text x="214" y="216" fill="#3f3a34" font-family="Georgia, 'Times New Roman', serif" font-size="22">React, React Native, Angular</text>
 </svg>
