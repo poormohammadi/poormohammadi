@@ -1,5 +1,5 @@
 <p align="center">
-  <img alt="Ali Poormohammadi — frontend developer" src="./assets/banner-dark.svg?v=3" width="100%">
+  <img alt="Ali Poormohammadi — frontend developer" src="./assets/banner-dark.svg?v=4" width="100%">
 </p>
 
 I build interfaces that stay clear when the product gets complicated. Most of my work is in **React**, **React Native**, and **Angular**: forms, dashboards, mobile flows, and the small tools that make those screens easier to live with.

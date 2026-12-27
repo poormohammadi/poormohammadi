@@ -1,15 +1,59 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
   <title id="title">Ali Poormohammadi</title>
   <desc id="desc">Frontend developer working in React, React Native, and Angular.</desc>
+  <style>
+    .frame {
+      stroke-dasharray: 2800;
+      stroke-dashoffset: 2800;
+      animation: draw 2.2s ease forwards;
+    }
+    .mark {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: turn 22s linear infinite;
+    }
+    .core {
+      animation: breathe 3.4s ease-in-out infinite;
+    }
+    .label {
+      animation: rise 0.9s ease both;
+    }
+    .name {
+      animation: rise 0.9s ease 0.12s both;
+    }
+    .stack {
+      animation: rise 0.9s ease 0.24s both;
+    }
+    @keyframes draw {
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes turn {
+      to { transform: rotate(360deg); }
+    }
+    @keyframes breathe {
+      0%, 100% { opacity: 0.55; }
+      50% { opacity: 1; }
+    }
+    @keyframes rise {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .frame, .mark, .core, .label, .name, .stack {
+        animation: none;
+      }
+      .frame { stroke-dashoffset: 0; }
+    }
+  </style>
   <rect width="1200" height="300" fill="#12110f"/>
-  <rect x="28" y="28" width="1144" height="244" fill="none" stroke="#f3efe6" stroke-width="1.2"/>
+  <rect class="frame" x="28" y="28" width="1144" height="244" fill="none" stroke="#f3efe6" stroke-width="1.2"/>
   <rect x="40" y="40" width="1120" height="220" fill="none" stroke="#f3efe6" stroke-opacity="0.16" stroke-width="1"/>
-  <g fill="none" stroke="#3dbaa8" stroke-width="1.4">
+  <g class="mark" fill="none" stroke="#3dbaa8" stroke-width="1.4">
     <path d="M96 150 L128 118 L160 150 L128 182 Z"/>
     <path d="M128 102 L176 150 L128 198 L80 150 Z"/>
-    <circle cx="128" cy="150" r="7" fill="#3dbaa8" stroke="none"/>
   </g>
-  <text x="214" y="112" fill="#3dbaa8" font-family="Georgia, 'Times New Roman', serif" font-size="18" letter-spacing="4">FRONTEND  ·  SINCE 2018</text>
-  <text x="212" y="172" fill="#f3efe6" font-family="Georgia, 'Times New Roman', serif" font-size="54">Ali Poormohammadi</text>
-  <text x="214" y="216" fill="#d9d2c5" font-family="Georgia, 'Times New Roman', serif" font-size="22">React, React Native, Angular</text>
+  <circle class="core" cx="128" cy="150" r="7" fill="#3dbaa8"/>
+  <text class="label" x="214" y="112" fill="#3dbaa8" font-family="Georgia, 'Times New Roman', serif" font-size="18" letter-spacing="4">FRONTEND  ·  SINCE 2018</text>
+  <text class="name" x="212" y="172" fill="#f3efe6" font-family="Georgia, 'Times New Roman', serif" font-size="54">Ali Poormohammadi</text>
+  <text class="stack" x="214" y="216" fill="#d9d2c5" font-family="Georgia, 'Times New Roman', serif" font-size="22">React, React Native, Angular</text>
 </svg>
