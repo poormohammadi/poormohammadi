@@ -1,19 +1,16 @@
 <p align="center">
-  <img alt="Ali Poormohammadi — frontend developer" src="./assets/banner-dark.svg?v=4" width="100%">
+  <img alt="Ali Poormohammadi — frontend developer" src="./assets/banner-dark.svg?v=5" width="100%">
 </p>
-
-I build interfaces that stay clear when the product gets complicated. Most of my work is in **React**, **React Native**, and **Angular**: forms, dashboards, mobile flows, and the small tools that make those screens easier to live with.
 
 ## Selected work
 
-| Project | What it is |
-| --- | --- |
-| [message-rewriter](https://github.com/poormohammadi/message-rewriter) | Chrome extension that rewrites a draft in place with your own Gemini or OpenAI key. |
-| [ng-smart-form](https://github.com/poormohammadi/ng-smart-form) | Angular Material library for building admin forms quickly. |
-| [ngx-persian-number-to-english](https://github.com/poormohammadi/ngx-persian-number-to-english) | Angular directive that converts Persian digits to English. |
-| [exchange-rates](https://github.com/poormohammadi/exchange-rates) | React dashboard for historical currency rates. |
-| [recipe-finder](https://github.com/poormohammadi/recipe-finder) | Expo app for searching recipes, reading a meal, and saving favorites. |
-| [react-native-weather-forecast](https://github.com/poormohammadi/react-native-weather-forecast) | React Native forecast for a city, with loading and error states. |
+| Project | Stars | What it is |
+| --- | --- | --- |
+| [message-rewriter](https://github.com/poormohammadi/message-rewriter) | <img alt="message-rewriter stars" src="https://img.shields.io/github/stars/poormohammadi/message-rewriter?style=flat&label=%E2%98%85&color=3dbaa8"> | Chrome extension that rewrites a draft in place with your own Gemini or OpenAI key. |
+| [ng-smart-form](https://github.com/poormohammadi/ng-smart-form) | <img alt="ng-smart-form stars" src="https://img.shields.io/github/stars/poormohammadi/ng-smart-form?style=flat&label=%E2%98%85&color=3dbaa8"> | Angular Material library for building admin forms quickly. |
+| [ng-material-multilevel-menu](https://github.com/ShankyTiwari/ng-material-multilevel-menu) | <img alt="ng-material-multilevel-menu stars" src="https://img.shields.io/github/stars/ShankyTiwari/ng-material-multilevel-menu?style=flat&label=%E2%98%85&color=3dbaa8"> | Merged [pull request #99](https://github.com/ShankyTiwari/ng-material-multilevel-menu/pull/99): upgraded the library to Angular 9 and made menu items open in a new tab. |
+
+I build interfaces that stay clear when the product gets complicated. Most of my work is in **React**, **React Native**, and **Angular**: forms, dashboards, mobile flows, and the small tools that make those screens easier to live with.
 
 ## How I work
 
